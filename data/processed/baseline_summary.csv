@@ -1,0 +1,4 @@
+series,source,years,mean_growth,trend_slope_pp_per_year,trend_r2,lowess_first,lowess_last,ref_fig,rmse_raw_vs_paper,bias_raw_vs_paper,n_common,corr_raw_vs_paper,rmse_lowess_vs_paper,bias_lowess_vs_paper
+world,sample,1960–2014,3.3634,-0.0554,0.3130,5.5529,2.0332,fig1,0.7652,-0.2829,54,0.8699,0.5888,-0.3352
+developed,sample,1960–2014,3.0327,-0.0717,0.3790,5.6642,0.9157,fig2,0.2117,-0.1118,54,0.9954,,
+developing,sample,1960–2014,4.6917,-0.0075,0.0056,4.9136,5.3370,fig8,1.3714,-0.3668,54,0.6664,,

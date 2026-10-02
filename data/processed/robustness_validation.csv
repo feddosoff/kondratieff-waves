@@ -1,0 +1,12 @@
+series,reference,n,corr,rmse_pp,mean_diff_pp
+world,WB WLD,64,0.9719,0.4972,-0.2581
+world_noVEN,WB WLD,64,0.9709,0.4947,-0.2447
+world_noJPN,WB WLD,64,0.9689,0.4988,-0.2648
+world_eqw,WB WLD,64,0.9075,0.9362,-0.4709
+developed,WB HIC,64,0.9939,0.2581,-0.1378
+developed_19,WB HIC,64,0.9843,0.3912,-0.1843
+developed_eqw,WB HIC,64,0.9432,0.7111,-0.2196
+developing,WB LMY,64,0.6879,1.5492,-0.3798
+developing_noVEN,WB LMY,64,0.6555,1.6010,-0.2677
+developing_eqw,WB LMY,64,0.6289,2.3978,-1.3191
+developing_chn,WB LMY,64,0.6855,2.5046,1.4585

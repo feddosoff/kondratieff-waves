@@ -1,0 +1,10 @@
+series,start,end,n,internal_gaps,nonpositive,min,max,transform,interpolated_years,frozen_years,interpolated_runs
+cpi,1209,2024,816,0,0,0.0776462,133.846,dlog,21,0,12
+gdp,1270,2024,755,0,0,0.129717,118.897,dlog,0,0,0
+consol,1703,2024,322,0,0,1.05688,15.1733,diff,3,8,3
+bank_rate,1695,2024,330,0,0,0.106575,16.3005,diff,2,138,2
+shares,1700,2024,325,0,0,0.731929,4460.92,dlog_real,0,0,0
+coal,1700,2024,325,0,0,0.855144,1999.49,dlog,127,0,6
+patents_eng,1700,1851,152,0,2,0,572,dlog1p,0,0,0
+patents_us,1790,2020,231,0,0,3,354430,dlog,0,0,0
+population,1086,2016,931,0,0,1710,55219,dlog,446,0,19

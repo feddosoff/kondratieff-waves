@@ -1,0 +1,37 @@
+case,detrend,hp_lamb,coi,rule,expected,nan_share,nan_share_feasible,n_feasible,n_valid,mean_f,mean_period,slope,t_stat,sign,label,sig_share_band_coi
+S1,hamilton,,period,ar1,"f(t) ≈ 1/50 = 0.020, df/dt ≈ 0 (H1) — outside COI on N=141, see CLAUDE.md",0.7203,0.5062,81,40,0.0198,50.3787,0.0000,103.9620,≈0,H0 (no sustained significant ridge),0.1234
+S1,hamilton,,period,iaaft,"f(t) ≈ 1/50 = 0.020, df/dt ≈ 0 (H1) — outside COI on N=141, see CLAUDE.md",0.9650,0.9383,81,5,0.0198,50.3942,,,insufficient,H0 (no sustained significant ridge),0.0476
+S1,hamilton,,period,both,"f(t) ≈ 1/50 = 0.020, df/dt ≈ 0 (H1) — outside COI on N=141, see CLAUDE.md",0.9650,0.9383,81,5,0.0198,50.3942,,,insufficient,H0 (no sustained significant ridge),0.0406
+S1,linear,,period,ar1,"f(t) ≈ 1/50 = 0.020, df/dt ≈ 0 (H1) — outside COI on N=141, see CLAUDE.md",0.7203,0.5062,81,40,0.0199,50.3228,0.0000,335.7832,≈0,H0 (no sustained significant ridge),0.1231
+S1,linear,,period,iaaft,"f(t) ≈ 1/50 = 0.020, df/dt ≈ 0 (H1) — outside COI on N=141, see CLAUDE.md",1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0414
+S1,linear,,period,both,"f(t) ≈ 1/50 = 0.020, df/dt ≈ 0 (H1) — outside COI on N=141, see CLAUDE.md",1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0355
+S1b,hamilton,,period,ar1,"f(t) ≈ 1/38 = 0.026, df/dt ≈ 0 (H1)",0.5524,0.2099,81,64,0.0262,38.1340,0.0000,76.8338,≈0,H1 (stable period),0.1662
+S1b,hamilton,,period,iaaft,"f(t) ≈ 1/38 = 0.026, df/dt ≈ 0 (H1)",1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0330
+S1b,hamilton,,period,both,"f(t) ≈ 1/38 = 0.026, df/dt ≈ 0 (H1)",1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0330
+S1b,linear,,period,ar1,"f(t) ≈ 1/38 = 0.026, df/dt ≈ 0 (H1)",0.5524,0.2099,81,64,0.0262,38.1165,0.0000,89.7880,≈0,H1 (stable period),0.1759
+S1b,linear,,period,iaaft,"f(t) ≈ 1/38 = 0.026, df/dt ≈ 0 (H1)",1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0375
+S1b,linear,,period,both,"f(t) ≈ 1/38 = 0.026, df/dt ≈ 0 (H1)",1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0375
+S2,hamilton,,period,ar1,f(t) rising from ≈ 0.017 to ≈ 0.033 (H2),0.5594,0.2222,81,63,0.0259,38.5935,0.0001,8.5099,+,H2 (period compression),0.1762
+S2,hamilton,,period,iaaft,f(t) rising from ≈ 0.017 to ≈ 0.033 (H2),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0162
+S2,hamilton,,period,both,f(t) rising from ≈ 0.017 to ≈ 0.033 (H2),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0162
+S2,linear,,period,ar1,f(t) rising from ≈ 0.017 to ≈ 0.033 (H2),0.5594,0.2222,81,63,0.0256,39.0015,0.0001,8.2937,+,H2 (period compression),0.1796
+S2,linear,,period,iaaft,f(t) rising from ≈ 0.017 to ≈ 0.033 (H2),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0129
+S2,linear,,period,both,f(t) rising from ≈ 0.017 to ≈ 0.033 (H2),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0129
+S2b,hamilton,,period,ar1,f(t) rising from ≈ 0.022 to ≈ 0.036 (H2),0.4895,0.0988,81,73,0.0299,33.4331,0.0001,13.9236,+,H2 (period compression),0.1519
+S2b,hamilton,,period,iaaft,f(t) rising from ≈ 0.022 to ≈ 0.036 (H2),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0000
+S2b,hamilton,,period,both,f(t) rising from ≈ 0.022 to ≈ 0.036 (H2),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0000
+S2b,linear,,period,ar1,f(t) rising from ≈ 0.022 to ≈ 0.036 (H2),0.4895,0.0988,81,73,0.0295,33.8874,0.0001,13.2618,+,H2 (period compression),0.1589
+S2b,linear,,period,iaaft,f(t) rising from ≈ 0.022 to ≈ 0.036 (H2),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0000
+S2b,linear,,period,both,f(t) rising from ≈ 0.022 to ≈ 0.036 (H2),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0000
+S3,hamilton,,period,ar1,no significant K-band energy (H0),0.7972,0.6420,81,29,0.0202,49.5808,0.0001,1.8581,≈0,H0 (no sustained significant ridge),0.0336
+S3,hamilton,,period,iaaft,no significant K-band energy (H0),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0000
+S3,hamilton,,period,both,no significant K-band energy (H0),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0000
+S3,linear,,period,ar1,no significant K-band energy (H0),0.7203,0.5062,81,40,0.0205,48.6874,0.0000,61.6210,≈0,H0 (no sustained significant ridge),0.0478
+S3,linear,,period,iaaft,no significant K-band energy (H0),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0000
+S3,linear,,period,both,no significant K-band energy (H0),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0000
+S4,hamilton,,period,ar1,no significant K-band energy (H0),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0000
+S4,hamilton,,period,iaaft,no significant K-band energy (H0),0.8112,0.6667,81,27,0.0183,54.5270,0.0000,0.3750,≈0,H0 (no sustained significant ridge),0.0503
+S4,hamilton,,period,both,no significant K-band energy (H0),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0000
+S4,linear,,period,ar1,no significant K-band energy (H0),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0000
+S4,linear,,period,iaaft,no significant K-band energy (H0),0.9301,0.8765,81,10,0.0182,54.8678,-0.0000,-42.0397,≈0,H0 (no sustained significant ridge),0.0235
+S4,linear,,period,both,no significant K-band energy (H0),1.0000,1.0000,81,0,,,,,insufficient,H0 (no sustained significant ridge),0.0000

@@ -1,0 +1,22 @@
+# Python 3.12 (3.14 lacks wheels for ruptures/numba)
+numpy>=2.0,<2.4
+scipy>=1.10
+pandas>=2.0
+statsmodels>=0.14
+ssqueezepy>=0.6
+ruptures>=1.1
+arch>=6.0
+pyts>=0.12
+nolitsa @ git+https://github.com/manu-mannattil/nolitsa
+matplotlib>=3.7
+openpyxl
+pyyaml
+requests
+pytest
+
+# notebooks (notebooks/build_notebooks.py)
+nbformat
+nbclient
+ipykernel
+jupyterlab
+nbconvert

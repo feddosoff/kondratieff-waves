@@ -1,0 +1,6 @@
+sample,reference,n,first,last,corr,rmse_pp,mean_diff_pp
+world,Maddison bottom-up (141 countries),72,1951,2022,0.9075,0.9528,-0.5545
+world,Maddison World row (benchmark intervals),14,1960,2022,0.9683,0.8448,-0.5326
+world,World Bank WLD (World),64,1961,2024,0.9719,0.4972,-0.2581
+developed,World Bank HIC (High income),64,1961,2024,0.9939,0.2581,-0.1378
+developing,World Bank LMY (Low & middle income),64,1961,2024,0.6879,1.5492,-0.3798

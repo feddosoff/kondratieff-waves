@@ -1,0 +1,17 @@
+.venv/
+.venv_tmp/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+logs/
+
+# Paper 2 large raw file (re-download: see CLAUDE.md, Paper 2 data)
+data/raw/paper2/boe_millennium.xlsx
+
+# Paper 2 simulation reference tables and fitted forests (regenerate: python -m src.p2.sbi)
+data/processed/paper2/sims/
+data/processed/paper2/models/
+
+# third-party PDF (download, see README)
+data/raw/refs/

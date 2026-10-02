@@ -1,0 +1,4 @@
+series,years,mean,trend_slope_pp_per_year,trend_r2,lowess_peak_1965_78,lowess_trough_1978_95,trough_year,lowess_peak_2000_end,downswing_pp,upswing_pp,china_share_of_LMY_end
+LMY,1961–2014,5.0608,0.0208,0.0343,5.5959,3.6871,1985,6.3556,1.9088,2.6685,0.4301
+LMY ex CHN,1961–2014,4.1622,-0.0298,0.0722,5.5341,2.7990,1987,4.3815,2.7351,1.5825,0.4301
+"LMY ex CHN, IND",1961–2014,4.0531,-0.0418,0.1134,5.6988,2.6099,1987,4.0410,3.0889,1.4311,0.4301

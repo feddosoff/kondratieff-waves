@@ -1,0 +1,7 @@
+series,year,original,winsorized
+world,1945.0000,-6.9908,-6.8177
+world,1950.0000,7.6649,6.8190
+developed,1945.0000,-8.0921,-7.8397
+developed,1950.0000,8.0044,7.4194
+developing,1897.0000,13.2570,10.9169
+developing,1947.0000,-9.3785,-8.1511

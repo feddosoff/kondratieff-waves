@@ -1,0 +1,7 @@
+series,link_year,method,link_value,overlap_start,overlap_end,overlap_n,overlap_corr,overlap_mean_abs_diff
+cpi,2016,ratio,0.9996,1988,2016,29,0.999532,0.044101
+gdp,2016,ratio,4.27555e-05,1948,2016,69,0.965699,0.323008
+consol,2016,difference,0.682441,1990,2016,27,0.822857,0.280539
+consol_vs_boe10y,2016,none,,1929,2016,88,0.904977,0.264987
+bank_rate,2016,none (same rate),0,2000,2016,17,1,1.97094e-10
+shares,2016,ratio,35.7545,1990,2016,27,0.992558,1.67501

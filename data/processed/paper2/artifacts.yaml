@@ -1,0 +1,742 @@
+meta:
+  _about: Artefact documentation per series (brief v6 §2.6, phase 1). Manual fields come from the source documentation
+    (BoE Millennium v3.1 sheets A1/A8/A21/A31/A47, OWID metadata); interpolated_runs / frozen_runs are detected
+    automatically (exact collinearity of 3+ consecutive points in levels or logs, rtol 1e-6). '[check]' = to verify
+    before registration.
+  end_year: 2024
+  unit_of_analysis: England → GB → UK (brief §5.1)
+cpi:
+  description: Consumer price index, England → GB → UK, 2015=100
+  role: metric
+  timing: annual average
+  segments:
+  - start: 1209
+    end: 1661
+    source: Clark (2009, 2014) cost of living, England
+    construction: reconstruction from commodity prices; missing years log-linearly interpolated (see interpolated_runs)
+  - start: 1662
+    end: 1750
+    source: Schumpeter–Gilboy consumer price index (Mitchell 1988)
+    construction: commodity-price index, England
+  - start: 1751
+    end: 1770
+    source: Crafts and Mills (1994)
+    construction: GB cost of living
+  - start: 1771
+    end: 1882
+    source: Feinstein (1998)
+    construction: GB cost of living
+  - start: 1883
+    end: 1914
+    source: Feinstein (1991)
+    construction: UK cost of living
+  - start: 1915
+    end: 1949
+    source: ONS (O'Donoghue et al. 2004)
+    construction: cost of living / RPI
+  - start: 1950
+    end: 2016
+    source: ONS CPI (BoE A47)
+    construction: official index
+  - start: 2017
+    end: 2024
+    source: ONS D7BT (MM23)
+    construction: official index
+  splices:
+  - 1662
+  - 1751
+  - 1771
+  - 1883
+  - 1915
+  - 1950
+  - 2017
+  source_years_verified: 'verified numerically 2026-10-02: CPI growth equals the named A47 source column exactly
+    in each span (splice = first year whose growth comes from the new source)'
+  territory_changes:
+  - 1707
+  - 1801
+  - 1922
+  smoothing: pre-1750 indices are built from a limited basket of commodity prices; no explicit moving average documented
+    [check Clark 2009] → w ~ U{1..11} nuisance for 1209–1750 (brief §2.6)
+  measurement_noise: decreasing over time; no published standard errors → nuisance parameter
+  span:
+  - 1209
+  - 2024
+  transform: dlog
+  interpolated_runs:
+  - kind: loglinear
+    start: 1213
+    end: 1213
+    n_years: 1
+    benchmarks:
+    - 1212
+    - 1214
+  - kind: loglinear
+    start: 1215
+    end: 1215
+    n_years: 1
+    benchmarks:
+    - 1214
+    - 1216
+  - kind: loglinear
+    start: 1222
+    end: 1222
+    n_years: 1
+    benchmarks:
+    - 1221
+    - 1223
+  - kind: loglinear
+    start: 1228
+    end: 1231
+    n_years: 4
+    benchmarks:
+    - 1227
+    - 1232
+  - kind: loglinear
+    start: 1234
+    end: 1234
+    n_years: 1
+    benchmarks:
+    - 1233
+    - 1235
+  - kind: loglinear
+    start: 1238
+    end: 1244
+    n_years: 7
+    benchmarks:
+    - 1237
+    - 1245
+  - kind: linear
+    start: 1709
+    end: 1709
+    n_years: 1
+    benchmarks:
+    - 1708
+    - 1710
+  - kind: linear
+    start: 1738
+    end: 1738
+    n_years: 1
+    benchmarks:
+    - 1737
+    - 1739
+  - kind: linear
+    start: 1753
+    end: 1753
+    n_years: 1
+    benchmarks:
+    - 1752
+    - 1754
+  - kind: linear
+    start: 1826
+    end: 1826
+    n_years: 1
+    benchmarks:
+    - 1825
+    - 1827
+  - kind: linear
+    start: 1849
+    end: 1849
+    n_years: 1
+    benchmarks:
+    - 1848
+    - 1850
+  - kind: loglinear
+    start: 1935
+    end: 1935
+    n_years: 1
+    benchmarks:
+    - 1934
+    - 1936
+  frozen_runs: []
+  extension_splice:
+    link_year: 2016
+    method: ratio
+    link_value: 0.9996002979145978
+    overlap_start: 1988
+    overlap_end: 2016
+    overlap_n: 29
+    overlap_corr: 0.9995320531400769
+    overlap_mean_abs_diff: 0.04410099313553343
+gdp:
+  description: 'Real GDP: England 1270–1700, UK constant post-1922 borders 1701+ (BoE A1 composite, factor cost)'
+  role: metric
+  timing: annual
+  segments:
+  - start: 1270
+    end: 1700
+    source: Broadberry et al. (2015), English GDP(O)
+    construction: output-based reconstruction (agriculture, industry, services)
+  - start: 1701
+    end: 1801
+    source: Broadberry et al. (2015), GB GDP(O) (BoE A8 col. 38)
+    construction: output-based reconstruction
+  - start: 1802
+    end: 1920
+    source: 'BoE chain-linked GB+NI estimate (A8 col. 90): Broadberry et al., Feinstein (1972) compromise, Solomou
+      and Weale (1991) balanced 1870–1913'
+    construction: chain-linked; internal source changes around 1855 / 1870 / 1914 [check exact years]
+  - start: 1921
+    end: 1948
+    source: Sefton and Weale (1995) balanced GDP (A8 col. 93)
+    construction: balanced output–expenditure–income estimate
+  - start: 1949
+    end: 2016
+    source: ONS GDP at factor cost (A8 col. 95)
+    construction: official
+  - start: 2017
+    end: 2024
+    source: ONS ABMI (market prices, chained volume)
+    construction: official; market prices vs factor-cost composite
+  splices:
+  - 1701
+  - 1802
+  - 1855
+  - 1870
+  - 1914
+  - 1921
+  - 1949
+  - 2017
+  territory_changes:
+  - 1707
+  - 1801
+  - 1922
+  smoothing: Broadberry et al. sectoral series partly interpolated between benchmark years and smoothed [check]
+    → w ~ U{1..11} nuisance for 1270–1819
+  measurement_noise: decreasing; Broadberry et al. give no annual s.e. → nuisance parameter
+  source_years_verified: '1701, 1802, 1921, 1949 verified numerically 2026-10-02: composite growth equals the named
+    A8 column exactly in those spans'
+  span:
+  - 1270
+  - 2024
+  transform: dlog
+  interpolated_runs: []
+  frozen_runs: []
+  extension_splice:
+    link_year: 2016
+    method: ratio
+    link_value: 4.2755544059928714e-05
+    overlap_start: 1948
+    overlap_end: 2016
+    overlap_n: 69
+    overlap_corr: 0.9656990614083987
+    overlap_mean_abs_diff: 0.32300829888515825
+consol:
+  description: Long-term government bond yield, %
+  role: metric
+  timing: calendar-year average
+  segments:
+  - start: 1703
+    end: 1726
+    source: yields on new long-term issues (BoE A31)
+    construction: ''
+  - start: 1727
+    end: 1755
+    source: 3 % perpetual annuities (BoE A31)
+    construction: ''
+  - start: 1756
+    end: 2015
+    source: Consols (BoE A31/M10); Klovland (1994) adjustment 1888–1903
+    construction: market yield
+  - start: 2016
+    end: 2016
+    source: BoE 20-y zero-coupon yield
+    construction: market yield
+  - start: 2017
+    end: 2024
+    source: OECD IRLT (10-y benchmark)
+    construction: difference splice
+  splices:
+  - 1727
+  - 1756
+  - 1888
+  - 1904
+  - 2016
+  - 2017
+  territory_changes: []
+  smoothing: none (market data); 1703–1726 sparse new-issue yields [check for repeated values]
+  measurement_noise: small
+  span:
+  - 1703
+  - 2024
+  transform: diff
+  interpolated_runs:
+  - kind: linear
+    start: 1728
+    end: 1728
+    n_years: 1
+    benchmarks:
+    - 1727
+    - 1729
+  - kind: linear
+    start: 1742
+    end: 1742
+    n_years: 1
+    benchmarks:
+    - 1741
+    - 1743
+  - kind: linear
+    start: 1750
+    end: 1750
+    n_years: 1
+    benchmarks:
+    - 1749
+    - 1751
+  frozen_runs:
+  - kind: constant
+    start: 1704
+    end: 1708
+    n_years: 5
+    benchmarks:
+    - 1703
+    - 1709
+  - kind: constant
+    start: 1723
+    end: 1725
+    n_years: 3
+    benchmarks:
+    - 1722
+    - 1726
+  extension_splice:
+    link_year: 2016
+    method: difference
+    link_value: 0.682441053
+    overlap_start: 1990
+    overlap_end: 2016
+    overlap_n: 27
+    overlap_corr: 0.8228573239913968
+    overlap_mean_abs_diff: 0.28053902357692323
+bank_rate:
+  description: Bank Rate (official rate), %, calendar-year average
+  role: metric (informative only from 1822)
+  timing: calendar-year average; 2017+ day-weighted from change dates
+  segments:
+  - start: 1695
+    end: 1971
+    source: Bank Rate (BoE A31/M9)
+    construction: administered rate
+  - start: 1972
+    end: 2006
+    source: MLR / Band 1 dealing rate / repo rate (BoE A31)
+    construction: ''
+  - start: 2007
+    end: 2016
+    source: Bank Rate (BoE A31)
+    construction: ''
+  - start: 2017
+    end: 2024
+    source: BoE Bank Rate change history
+    construction: day-weighted average
+  splices:
+  - 1972
+  - 2017
+  territory_changes: []
+  smoothing: none
+  measurement_noise: none (administered)
+  notes: 'Usury laws capped rates at 5 % (1714–1833): Bank Rate is frozen at 5 % for 1720–1821, i.e. the series
+    carries no market information before 1822. Long-run rate analysis should use consol.'
+  span:
+  - 1695
+  - 2024
+  transform: diff
+  interpolated_runs:
+  - kind: linear
+    start: 1699
+    end: 1699
+    n_years: 1
+    benchmarks:
+    - 1698
+    - 1700
+  - kind: linear
+    start: 1827
+    end: 1827
+    n_years: 1
+    benchmarks:
+    - 1826
+    - 1828
+  frozen_runs:
+  - kind: constant
+    start: 1697
+    end: 1697
+    n_years: 1
+    benchmarks:
+    - 1696
+    - 1698
+  - kind: constant
+    start: 1701
+    end: 1714
+    n_years: 14
+    benchmarks:
+    - 1700
+    - 1715
+  - kind: constant
+    start: 1721
+    end: 1820
+    n_years: 100
+    benchmarks:
+    - 1720
+    - 1821
+  - kind: constant
+    start: 1829
+    end: 1834
+    n_years: 6
+    benchmarks:
+    - 1828
+    - 1835
+  - kind: constant
+    start: 1934
+    end: 1937
+    n_years: 4
+    benchmarks:
+    - 1933
+    - 1938
+  - kind: constant
+    start: 1941
+    end: 1949
+    n_years: 9
+    benchmarks:
+    - 1940
+    - 1950
+  - kind: constant
+    start: 2011
+    end: 2014
+    n_years: 4
+    benchmarks:
+    - 2010
+    - 2015
+  extension_splice:
+    link_year: 2016
+    method: none (same rate)
+    link_value: 0.0
+    overlap_start: 2000
+    overlap_end: 2016
+    overlap_n: 17
+    overlap_corr: 1.0
+    overlap_mean_abs_diff: 1.970936296114001e-10
+shares:
+  description: Share price index, April 1962=100 (nominal); real version deflated by cpi
+  role: metric
+  timing: year end, except Mirowski's annual averages (1700–1810)
+  segments:
+  - start: 1700
+    end: 1810
+    source: 'Mirowski (1981): unweighted average of six companies'
+    construction: annual average
+  - start: 1811
+    end: 1824
+    source: Gayer, Rostow and Schwartz (1953) excl. mines
+    construction: year end
+  - start: 1825
+    end: 1869
+    source: Acheson et al. (2009), 681 companies
+    construction: market-capitalisation weighted
+  - start: 1870
+    end: 1913
+    source: Grossman (1997), 520–1150 securities
+    construction: market-capitalisation weighted
+  - start: 1914
+    end: 1961
+    source: Banker's Magazine / Morgan (1952) / LCES / Actuaries' indices (BoE M13)
+    construction: year end; several index changes inside the segment
+  - start: 1962
+    end: 2016
+    source: FTSE All-Share (BoE M13)
+    construction: year end
+  - start: 2017
+    end: 2024
+    source: OECD SHARE (December value)
+    construction: ratio splice
+  splices:
+  - 1811
+  - 1825
+  - 1870
+  - 1914
+  - 1962
+  - 2017
+  territory_changes: []
+  smoothing: 'averaging (annual mean) in the Mirowski segment vs year-end later: timing change at 1811'
+  measurement_noise: few companies before 1811 → high idiosyncratic noise
+  source_years_verified: from BoE A31 columns 30–36 and M13 source rows (2026-10-02)
+  span:
+  - 1700
+  - 2024
+  transform: dlog_real
+  interpolated_runs: []
+  frozen_runs: []
+  extension_splice:
+    link_year: 2016
+    method: ratio
+    link_value: 35.754530033717685
+    overlap_start: 1990
+    overlap_end: 2016
+    overlap_n: 27
+    overlap_corr: 0.9925576228208192
+    overlap_mean_abs_diff: 1.6750125929685136
+coal:
+  description: UK coal production, TWh
+  role: metric (energy)
+  timing: annual
+  segments:
+  - start: 1700
+    end: 1899
+    source: NIC (2020) UK historical energy data / Fouquet
+    construction: reconstruction; linear interpolation between benchmarks in the 18th century
+  - start: 1900
+    end: 1964
+    source: Etemad and Luciani (1991)
+    construction: ''
+  - start: 1965
+    end: 2024
+    source: Energy Institute Statistical Review / EIA
+    construction: ''
+  splices:
+  - 1900
+  - 1965
+  territory_changes:
+  - 1922
+  smoothing: benchmark interpolation (see interpolated_runs)
+  measurement_noise: nuisance parameter
+  notes: 'Industry collapse after 1990 (production → ~0 by 2024): the end of the series is dominated by a structural
+    decline; strikes 1921, 1926, 1984 give single-year outliers.'
+  span:
+  - 1700
+  - 2024
+  transform: dlog
+  interpolated_runs:
+  - kind: linear
+    start: 1701
+    end: 1749
+    n_years: 49
+    benchmarks:
+    - 1700
+    - 1750
+  - kind: linear
+    start: 1751
+    end: 1774
+    n_years: 24
+    benchmarks:
+    - 1750
+    - 1775
+  - kind: linear
+    start: 1776
+    end: 1799
+    n_years: 24
+    benchmarks:
+    - 1775
+    - 1800
+  - kind: linear
+    start: 1801
+    end: 1828
+    n_years: 28
+    benchmarks:
+    - 1800
+    - 1829
+  - kind: linear
+    start: 1835
+    end: 1835
+    n_years: 1
+    benchmarks:
+    - 1834
+    - 1836
+  - kind: linear
+    start: 1838
+    end: 1838
+    n_years: 1
+    benchmarks:
+    - 1837
+    - 1839
+  frozen_runs: []
+patents_eng:
+  description: Patents awarded in England (Bottomley 2014, via OWID)
+  role: metric (technology, 4A); covariate for M4 / Tech_proxy
+  timing: annual counts
+  segments:
+  - start: 1700
+    end: 1851
+    source: Bottomley (2014), EEH 54
+    construction: count
+  splices: []
+  territory_changes: []
+  smoothing: none
+  measurement_noise: Poisson-like count noise; counts of 1–10 before ~1750 → transform log(1+x)
+  notes: Ends 1851 (Patent Law Amendment Act 1852 changed the system); post-1852 UK counts not found in machine-readable
+    form.
+  span:
+  - 1700
+  - 1851
+  transform: dlog1p
+  interpolated_runs: []
+  frozen_runs: []
+patents_us:
+  description: US utility (invention) patents granted (USPTO via OWID)
+  role: metric (technology, 4A) — US, not UK; for the secondary/core unit and Tech_proxy
+  timing: annual counts
+  segments:
+  - start: 1790
+    end: 2020
+    source: USPTO, U.S. patent activity since 1790
+    construction: count
+  splices: []
+  territory_changes: []
+  smoothing: none
+  measurement_noise: small; 1836 Patent Office fire / Patent Act 1836 regime change
+  notes: 1790–1835 counts are small and reflect a registration (not examination) regime.
+  span:
+  - 1790
+  - 2020
+  transform: dlog
+  interpolated_runs: []
+  frozen_runs: []
+population:
+  description: Population of England, thousands
+  role: control (brief §4.6)
+  timing: annual
+  segments:
+  - start: 1086
+    end: 2016
+    source: BoE A21 (Broadberry et al. 2015; Wrigley et al.)
+    construction: benchmark years (1086, 1290, …) log-linearly interpolated before 1541 [check]
+  splices:
+  - 1541
+  territory_changes: []
+  smoothing: interpolation between benchmarks
+  measurement_noise: nuisance
+  span:
+  - 1086
+  - 2016
+  transform: dlog
+  interpolated_runs:
+  - kind: loglinear
+    start: 1087
+    end: 1189
+    n_years: 103
+    benchmarks:
+    - 1086
+    - 1190
+  - kind: loglinear
+    start: 1191
+    end: 1219
+    n_years: 29
+    benchmarks:
+    - 1190
+    - 1220
+  - kind: loglinear
+    start: 1221
+    end: 1249
+    n_years: 29
+    benchmarks:
+    - 1220
+    - 1250
+  - kind: loglinear
+    start: 1251
+    end: 1278
+    n_years: 28
+    benchmarks:
+    - 1250
+    - 1279
+  - kind: loglinear
+    start: 1280
+    end: 1289
+    n_years: 10
+    benchmarks:
+    - 1279
+    - 1290
+  - kind: linear
+    start: 1291
+    end: 1314
+    n_years: 24
+    benchmarks:
+    - 1290
+    - 1315
+  - kind: loglinear
+    start: 1316
+    end: 1324
+    n_years: 9
+    benchmarks:
+    - 1315
+    - 1325
+  - kind: loglinear
+    start: 1326
+    end: 1347
+    n_years: 22
+    benchmarks:
+    - 1325
+    - 1348
+  - kind: loglinear
+    start: 1349
+    end: 1350
+    n_years: 2
+    benchmarks:
+    - 1348
+    - 1351
+  - kind: loglinear
+    start: 1352
+    end: 1376
+    n_years: 25
+    benchmarks:
+    - 1351
+    - 1377
+  - kind: loglinear
+    start: 1378
+    end: 1399
+    n_years: 22
+    benchmarks:
+    - 1377
+    - 1400
+  - kind: loglinear
+    start: 1401
+    end: 1429
+    n_years: 29
+    benchmarks:
+    - 1400
+    - 1430
+  - kind: loglinear
+    start: 1431
+    end: 1449
+    n_years: 19
+    benchmarks:
+    - 1430
+    - 1450
+  - kind: loglinear
+    start: 1451
+    end: 1521
+    n_years: 71
+    benchmarks:
+    - 1450
+    - 1522
+  - kind: loglinear
+    start: 1523
+    end: 1539
+    n_years: 17
+    benchmarks:
+    - 1522
+    - 1540
+  - kind: loglinear
+    start: 1862
+    end: 1863
+    n_years: 2
+    benchmarks:
+    - 1861
+    - 1864
+  - kind: loglinear
+    start: 1867
+    end: 1869
+    n_years: 3
+    benchmarks:
+    - 1866
+    - 1870
+  - kind: loglinear
+    start: 1874
+    end: 1874
+    n_years: 1
+    benchmarks:
+    - 1873
+    - 1875
+  - kind: loglinear
+    start: 1884
+    end: 1884
+    n_years: 1
+    benchmarks:
+    - 1883
+    - 1885
+  frozen_runs: []
