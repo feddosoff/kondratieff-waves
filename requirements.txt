@@ -20,3 +20,4 @@ nbclient
 ipykernel
 jupyterlab
 nbconvert
+python-docx

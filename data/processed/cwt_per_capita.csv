@@ -1,0 +1,39 @@
+series,detrend,coi,omega0,phi,sig_ar1,sig_iaaft,label,ssa_periods,ssa_share
+world pc,hamilton,efolding,6.0000,0.2082,0.0000,0.0401,H0 (no sustained significant ridge),[42],0.0183
+world pc,hamilton,period,6.0000,0.2082,0.0000,0.0163,H0 (no sustained significant ridge),[42],0.0183
+world pc,hamilton,efolding,5.0000,0.2082,0.0000,0.0323,H0 (no sustained significant ridge),[42],0.0183
+world pc,hamilton,efolding,7.0000,0.2082,0.0000,0.0741,H0 (no sustained significant ridge),[42],0.0183
+world pc,linear,efolding,6.0000,0.2191,0.0000,0.0042,H0 (no sustained significant ridge),[],0.0000
+world pc,linear,period,6.0000,0.2191,0.0000,0.0029,H0 (no sustained significant ridge),[],0.0000
+world pc,linear,efolding,5.0000,0.2191,0.0000,0.0039,H0 (no sustained significant ridge),[],0.0000
+world pc,linear,efolding,7.0000,0.2191,0.0000,0.0000,H0 (no sustained significant ridge),[],0.0000
+developed pc,hamilton,efolding,6.0000,0.2952,0.0000,0.1055,H0 (no sustained significant ridge),[34],0.0157
+developed pc,hamilton,period,6.0000,0.2952,0.0000,0.0497,H0 (no sustained significant ridge),[34],0.0157
+developed pc,hamilton,efolding,5.0000,0.2952,0.0000,0.0710,H0 (no sustained significant ridge),[34],0.0157
+developed pc,hamilton,efolding,7.0000,0.2952,0.0000,0.1630,H0 (no sustained significant ridge),[34],0.0157
+developed pc,linear,efolding,6.0000,0.2943,0.0000,0.0380,H0 (no sustained significant ridge),[33],0.0147
+developed pc,linear,period,6.0000,0.2943,0.0000,0.0000,H0 (no sustained significant ridge),[33],0.0147
+developed pc,linear,efolding,5.0000,0.2943,0.0000,0.0000,H0 (no sustained significant ridge),[33],0.0147
+developed pc,linear,efolding,7.0000,0.2943,0.0000,0.0000,H0 (no sustained significant ridge),[33],0.0147
+developing pc,hamilton,efolding,6.0000,-0.1199,0.0000,0.0000,H0 (no sustained significant ridge),[33],0.0028
+developing pc,hamilton,period,6.0000,-0.1199,0.0019,0.0000,H0 (no sustained significant ridge),[33],0.0028
+developing pc,hamilton,efolding,5.0000,-0.1199,0.0000,0.0000,H0 (no sustained significant ridge),[33],0.0028
+developing pc,hamilton,efolding,7.0000,-0.1199,0.0000,0.0000,H0 (no sustained significant ridge),[33],0.0028
+developing pc,linear,efolding,6.0000,-0.2053,0.0380,0.0127,H0 (no sustained significant ridge),[54],0.0714
+developing pc,linear,period,6.0000,-0.2053,0.2400,0.0105,H0 (no sustained significant ridge),[54],0.0714
+developing pc,linear,efolding,5.0000,-0.2053,0.1690,0.0219,H0 (no sustained significant ridge),[54],0.0714
+developing pc,linear,efolding,7.0000,-0.2053,0.0000,0.0000,H0 (no sustained significant ridge),[54],0.0714
+world pc no VEN,hamilton,efolding,6.0000,0.2083,0.0000,0.0000,H0 (no sustained significant ridge),,
+world pc no VEN,linear,efolding,6.0000,0.2190,0.0000,0.0000,H0 (no sustained significant ridge),,
+world pc no JPN,hamilton,efolding,6.0000,0.1839,0.0000,0.0000,H0 (no sustained significant ridge),,
+world pc no JPN,linear,efolding,6.0000,0.1945,0.0000,0.0000,H0 (no sustained significant ridge),,
+developed pc no JPN,hamilton,efolding,6.0000,0.2686,0.0000,0.0316,H0 (no sustained significant ridge),,
+developed pc no JPN,linear,efolding,6.0000,0.2674,0.0000,0.0000,H0 (no sustained significant ridge),,
+developing pc no VEN,hamilton,efolding,6.0000,-0.1192,0.0000,0.0000,H0 (no sustained significant ridge),,
+developing pc no VEN,linear,efolding,6.0000,-0.2021,0.0253,0.0000,H0 (no sustained significant ridge),,
+world pc equal weights,hamilton,efolding,6.0000,0.3286,0.0000,0.0295,H0 (no sustained significant ridge),,
+world pc equal weights,linear,efolding,6.0000,0.3301,0.0000,0.0000,H0 (no sustained significant ridge),,
+developed pc equal weights,hamilton,efolding,6.0000,0.3544,0.0000,0.1266,H0 (no sustained significant ridge),,
+developed pc equal weights,linear,efolding,6.0000,0.3595,0.0000,0.0570,H0 (no sustained significant ridge),,
+developing pc equal weights,hamilton,efolding,6.0000,0.2403,0.0000,0.0000,H0 (no sustained significant ridge),,
+developing pc equal weights,linear,efolding,6.0000,0.2144,0.0000,0.0000,H0 (no sustained significant ridge),,

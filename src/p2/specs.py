@@ -8,7 +8,7 @@ Windows are fixed here, before any analysis (brief v6 §8):
 * ``shares``       1701–2024  real share-price growth (index / CPI): CPI splices and interpolations included
 * ``coal``         1830–2024  growth; 1700–1828 is pure benchmark interpolation → excluded; ≤ 1853 reconstructed
 * ``patents_eng``  1701–1851  growth of log(1 + patents)
-* ``patents_us``   1791–2020  growth of patents (US; secondary)
+* ``patents_us``   1791–2020  growth of patents (US; secondary); phase test already run in src/patents.py, so excluded from the planned H6
 * ``p1_world``     1871–2024  Paper 1 world aggregate (already analysed in Paper 1 → not pre-registered;
                               used for power maps only, to show what Paper 1 could detect)
 
